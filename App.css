@@ -1,0 +1,137 @@
+/* Whole page */
+.page {
+  min-height: 100vh;
+  background: #eef2ff;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Card container */
+.card {
+  width: 100%;
+  max-width: 1000px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Headings */
+.title {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #475569;
+  margin-bottom: 25px;
+}
+
+/* Upload Section */
+.upload-box {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.upload-btn {
+  padding: 12px 20px;
+  background: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.upload-btn:disabled {
+  background: #93c5fd;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+/* Results */
+.results {
+  margin-top: 30px;
+}
+
+.section-title {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+/* Employee details table */
+.styled-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 25px;
+}
+
+.styled-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.value {
+  color: #0f172a;
+}
+
+/* Summary boxes */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.summary-box {
+  background: #e0e7ff;
+  padding: 15px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.summary-box h3 {
+  margin: 0 0 5px;
+  color: #1e3a8a;
+}
+
+/* Work entries */
+.scroll-container {
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+}
+
+.entries-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.entries-table th,
+.entries-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.entries-table th {
+  background: #1e3a8a;
+  color: white;
+  position: sticky;
+  top: 0;
+}
